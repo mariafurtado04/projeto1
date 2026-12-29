@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hoki whakamuri kia anga whakamua</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <h1><a class="home-link" href="index.html">Hoki whakamuri kia anga whakamua</a></h1>
+    <a class="about-link" id="about-link" href="#about">About</a>
+  </header>
+
+  <main class="gen" id="generator">
+    <div class="word-list">
+      <ul class="words picked" id="picked" aria-label="Chosen words"></ul>
+      <p class="choose">Choose a word</p>
+      <ul class="words" id="words" aria-label="Words"></ul>
+    </div>
+
+    <div class="path" id="path">
+      <ol class="steps" id="steps" aria-live="polite"></ol>
+      <div class="voices" id="voices" hidden></div>
+      <div class="actions" id="actions" hidden></div>
+    </div>
+
+    <div class="excerpt" id="excerpt" hidden></div>
+
+    <div class="masks" id="masks" aria-hidden="true"></div>
+
+    <svg class="line" id="line" aria-hidden="true"><path d=""></path></svg>
+  </main>
+
+  <section class="info" id="about" hidden>
+    <div class="about-text">
+      <p>This project explores how design education turns one way of knowing into a universal norm, and how that can be unlearned.</p>
+      <p>Built as a bibliography of twenty-five excerpts from three anthologies (<em>Design Struggles</em>, <em>Distributed</em> and <em>Extra-curricular</em>), it moves from How the Universal Is Taught to How the Universal Is Unlearned. It looks at the canon that perpetuates itself, at curricula copied across the world, at assessment presented as objective, and at the students and knowledges left outside the classroom. It also draws attention to the politics of citation: who is quoted, who is left out, and how a reading list decides what counts as knowledge. It proposes that knowledge is always situated, plural and made by many hands, and that unlearning the universal begins with reading otherwise.</p>
+      <p><em>Hoki whakamuri kia anga whakamua</em> is a Māori whakataukī (proverb): “look back in order to move forward”.</p>
+      <p>All excerpts are reproduced from the publications listed below and remain the work of their respective authors, credited alongside each text. Selection, editing and design by Maria Furtado and Eduardo Araújo.</p>
+    </div>
+
+    <dl class="about-refs">
+      <dt>References</dt>
+      <dd>Blamey, David, and Brad Haylock, eds. <em>Distributed</em>. London: Open Editions, 2018.</dd>
+      <dd>Lindgren, Jacob, ed. <em>Extra-curricular</em>. Eindhoven: Onomatopee, 2018.</dd>
+      <dd>Mareis, Claudia, and Nina Paim, eds. <em>Design Struggles: Intersecting Histories, Pedagogies, and Perspectives</em>. Amsterdam: Valiz, 2021.</dd>
+    </dl>
+
+    <dl class="credits">
+      <div><dt>Academic project developed in</dt><dd>Project I and Laboratory I, 2026–2027</dd></div>
+      <div><dt>Made by</dt><dd>Maria Furtado &amp; Eduardo Araújo</dd></div>
+      <div><dt>Within the</dt><dd>1st year of the Master’s in Communication Design</dd></div>
+      <div><dt>Supervised by</dt><dd>Luísa Ribas<br>Eva Gonçalves<br>Sara Orsi</dd></div>
+      <div><dt>At the</dt><dd>Faculty of Fine Arts<br>University of Lisbon</dd></div>
+    </dl>
+  </section>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
